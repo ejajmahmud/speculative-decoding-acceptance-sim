@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speculative-decoding-acceptance-sim"
+version = "0.1.0"
+description = "Analyzes draft-vs-target acceptance rates, optimal lookahead gamma, and speedup/cost tradeoffs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+speculative-decoding-acceptance-sim = "speculative_decoding_acceptance_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["speculative_decoding_acceptance_sim*"]
